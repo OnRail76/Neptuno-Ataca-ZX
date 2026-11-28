@@ -1,0 +1,19 @@
+PASS: phase 1 3 GAME OVER restarts, late BREAK trapped, no BASIC, title and fresh game restored
+PASS: phase 2 3 GAME OVER restarts, late BREAK trapped, no BASIC, title and fresh game restored
+PASS: late BREAK in resident block 8 carry clear, local stack and ERR-SP restored
+PASS: late BREAK in resident block 9 carry clear, local stack and ERR-SP restored
+PASS: late BREAK in resident block 10 carry clear, local stack and ERR-SP restored
+PASS: late BREAK in resident block 11 carry clear, local stack and ERR-SP restored
+PASS: late BREAK in resident block 12 carry clear, local stack and ERR-SP restored
+PASS: late BREAK in resident block 13 carry clear, local stack and ERR-SP restored
+PASS: late BREAK in resident block 14 carry clear, local stack and ERR-SP restored
+PASS: late BREAK in resident block 15 carry clear, local stack and ERR-SP restored
+PASS: late BREAK in resident block 16 carry clear, local stack and ERR-SP restored
+PASS: late BREAK in resident block 17 carry clear, local stack and ERR-SP restored
+PASS: late BREAK in resident block 18 carry clear, local stack and ERR-SP restored
+PASS: late BREAK in resident block 19 carry clear, local stack and ERR-SP restored
+PASS: late BREAK in resident block 20 carry clear, local stack and ERR-SP restored
+PASS: late BREAK in resident block 21 carry clear, local stack and ERR-SP restored
+PASS: late BREAK in resident block 22 carry clear, local stack and ERR-SP restored
+PASS: normal successful ROM return preserves carry and ERR-SP
+PASS: full campaign phase 2 death, late BREAK on restart payload, retry restores phase 1/title without BASIC

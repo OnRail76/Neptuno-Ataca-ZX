@@ -1,4 +1,4 @@
-# NEPTUNO ATACA — V1.1
+# NEPTUNO ATACA — V1.1.4
 
 <p align="center"><img src="ARTE/01_CARATULA_OFICIAL_SPECTRUM.png" alt="Carátula oficial de NEPTUNO ATACA" width="520"></p>
 
@@ -42,16 +42,16 @@ Utiliza un ZX Spectrum 48K o un emulador compatible. Carga el TAP mediante `LOAD
 
 GRIT ENGINE: renderizado Stack Blast, sprites predesplazados, oleadas coreografiadas y desplazamiento de un píxel. GRIT BEEPER ENGINE: melodía original y efectos sonoros.
 
-## Novedades de la V1.1
+## Novedades de la V1.1.4
 
-Diseño gráfico renovado de UFO, CHICKEN y TURRET. Animación de NEPTUNIAN corregida. TANK, los cinco escenarios, las oleadas, los jefes y el apartado sonoro se mantienen sin cambios.
+Multicarga segura con recuperación ante BREAK durante las transferencias residentes. Proyectiles de los jefes de 6 × 6 píxeles, con mayor contraste y margen de reacción. Banco de enemigos: UFO, CHICKEN, TURRET, NEPTUNIAN y TANK. Se mantienen los cinco escenarios, la campaña y el apartado sonoro.
 
 ## Descargas
 
-- [Juego V1.1 — TAP](NEPTUNO_ATACA_V1.1.tap)
-- [Manual, atlas y memoria técnica V1.1 — PDF](NEPTUNO_ATACA_V1.1_MANUAL_ATLAS_MEMORIA.pdf)
-- [Release V1.1 y fuentes](https://github.com/OnRail76/Neptuno-Ataca-ZX/releases/tag/v1.1)
-- [Notas de la revisión](DESARROLLO/V1.1/RELEASE_NOTES.md)
+- [Juego V1.1.4 — TAP](NEPTUNO_ATACA_V1.1.4.tap)
+- [Manual oficial, atlas y memoria técnica — PDF](NEPTUNO_ATACA_V1.1.4_MANUAL_ATLAS_MEMORIA.pdf)
+- [Release V1.1.4 y fuentes](https://github.com/OnRail76/Neptuno-Ataca-ZX/releases/tag/v1.1.4)
+- [Notas de versión](DESARROLLO/V1.1.4/RELEASE_NOTES.md)
 
 ![Captura del Mediterráneo V1.1](DOCUMENTACION/CAPTURAS_V1.1/captura_fase1.png)
 

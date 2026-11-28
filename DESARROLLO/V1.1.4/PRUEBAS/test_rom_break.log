@@ -1,0 +1,7 @@
+PASS: all 9 boot / first phase / title native ROM calls, SPACE held and re-pressed, registers and stack preserved
+PASS: phase 1 two ROM calls guarded; score, lives, cheat and stack preserved
+PASS: phase 2 two ROM calls guarded; score, lives, cheat and stack preserved
+PASS: phase 3 two ROM calls guarded; score, lives, cheat and stack preserved
+PASS: phase 4 two ROM calls guarded; score, lives, cheat and stack preserved
+PASS: phase 5 two ROM calls guarded; score, lives, cheat and stack preserved
+PASS: Kempston FIRE does not block ROM entry
