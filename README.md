@@ -2,7 +2,7 @@
 
 <p align="center"><img src="ARTE/01_CARATULA_OFICIAL_SPECTRUM.png" alt="Carátula oficial de NEPTUNO ATACA" width="520"></p>
 
-**Tony C. Ware · 2026 · ZX Spectrum 48K**
+**Tony C. Ware · 2026 · ZX Spectrum 48K / +3**
 
 Matamarcianos vertical de cinco fases, escrito en ensamblador Z80, con scroll continuo, multicarga de cinta y sonido beeper.
 
@@ -46,9 +46,14 @@ GRIT ENGINE: renderizado Stack Blast, sprites predesplazados, oleadas coreografi
 
 Multicarga segura con recuperación ante BREAK durante las transferencias residentes. Proyectiles de los jefes de 6 × 6 píxeles, con mayor contraste y margen de reacción. Banco de enemigos: UFO, CHICKEN, TURRET, NEPTUNIAN y TANK. Se mantienen los cinco escenarios, la campaña y el apartado sonoro.
 
+## Edición en disco para ZX Spectrum +3
+
+Cargador nativo +3DOS, datos comprimidos sin pérdida y lectura secuencial. Cinco fases y reinicio sin rebobinar. Selecciona Spectrum +3, inserta el DSK en la unidad A y utiliza LOADER. Edición aprobada por el autor en emulador.
+
 ## Descargas
 
 - [Juego V1.1.4 — TAP](NEPTUNO_ATACA_V1.1.4.tap)
+- [Juego V1.1.4 — DSK para Spectrum +3](NEPTUNO_ATACA_V1.1.4_PLUS3_FAST.dsk)
 - [Manual oficial, atlas y memoria técnica — PDF](NEPTUNO_ATACA_V1.1.4_MANUAL_ATLAS_MEMORIA.pdf)
 - [Release V1.1.4 y fuentes](https://github.com/OnRail76/Neptuno-Ataca-ZX/releases/tag/v1.1.4)
 - [Notas de versión](DESARROLLO/V1.1.4/RELEASE_NOTES.md)

@@ -1,0 +1,7 @@
+PASS phase 1
+PASS phase 2
+PASS phase 3
+PASS phase 4
+PASS phase 5
+PASS final screen, restart and 3 GAME OVER cycles; opens 1 seeks 5 reads 24 bytes read 127708
+PASS failed DOS read, abandon, reopen and recover to title
